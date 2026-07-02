@@ -1,5 +1,5 @@
 venv/
-data/
+data/cas_crashes.csv
 __pycache__/
 .DS_Store
 .ipynb_checkpoints/

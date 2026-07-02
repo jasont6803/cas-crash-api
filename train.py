@@ -9,11 +9,8 @@ import joblib
 import os
 
 print("Loading data...")
-df = pd.read_csv("data/cas_crashes.csv")
-
-# sample 200k rows for Railway memory constraints
-df = df.sample(n=200000, random_state=42)
-print(f"Sampled {len(df)} rows")
+df = pd.read_csv("data/cas_crashes_sample.csv")
+print(f"Loaded {len(df)} rows")
 
 # binary target
 df["is_serious"] = df["crashSeverity"].isin(
